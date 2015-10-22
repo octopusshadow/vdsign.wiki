@@ -1,4 +1,4 @@
-# Build the environment  
+# Requirements
 ## Install fiddler  
 Download fiddler from http://www.telerik.com/download/fiddler  
 ## Configure Fiddler for Android
